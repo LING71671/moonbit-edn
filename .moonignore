@@ -1,0 +1,7 @@
+# Keep development tools and research in the source repository.
+/cmd/
+/scripts/
+/docs/
+/evidence/
+/AGENTS.md
+/AGENTS_zh.md

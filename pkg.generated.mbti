@@ -1,0 +1,91 @@
+// Generated file, DON'T EDIT IT
+package "LING71671/edn"
+
+import {
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn read_all(String, options? : ReadOptions) -> Array[Value] raise EdnError
+
+pub fn read_one(String, options? : ReadOptions) -> Value raise EdnError
+
+pub fn write(Value) -> String raise EdnError
+
+// Errors
+#derive(Eq, @debug.Debug)
+pub(all) suberror EdnError {
+  ParseError(String, Location)
+  WriteError(String)
+}
+pub fn EdnError::equal(Self, Self) -> Bool
+pub fn EdnError::not_equal(Self, Self) -> Bool
+pub fn EdnError::to_repr(Self) -> @debug.Repr
+pub fn EdnError::to_string(Self) -> String
+
+// Types and methods
+#derive(Eq, @debug.Debug)
+pub(all) struct Location {
+  offset : Int32
+  line : Int32
+  column : Int32
+}
+pub fn Location::equal(Self, Self) -> Bool
+pub fn Location::not_equal(Self, Self) -> Bool
+pub fn Location::to_repr(Self) -> @debug.Repr
+
+#derive(Eq, @debug.Debug)
+pub(all) struct ReadOptions {
+  max_depth : Int32
+  max_token_length : Int32
+  max_input_length : Int32
+  max_forms : Int32
+  reject_unknown_tags : Bool
+}
+pub fn ReadOptions::default() -> Self
+pub fn ReadOptions::equal(Self, Self) -> Bool
+pub fn ReadOptions::not_equal(Self, Self) -> Bool
+pub fn ReadOptions::to_repr(Self) -> @debug.Repr
+
+pub struct Reader {
+  input : String
+  options : ReadOptions
+  mut offset : Int32
+  mut line : Int32
+  mut column : Int32
+  mut after_cr : Bool
+  mut forms : Int32
+}
+pub fn Reader::new(String, options? : ReadOptions) -> Self raise EdnError
+pub fn Reader::next(Self) -> Value? raise EdnError
+
+#derive(@debug.Debug)
+pub(all) enum Value {
+  Nil
+  Bool(Bool)
+  Text(String)
+  Character(Char)
+  Symbol(String)
+  Keyword(String)
+  Integer(Int64)
+  BigInteger(String)
+  Float(Double)
+  Decimal(String)
+  List(Array[Value])
+  Vector(Array[Value])
+  Map(Array[(Value, Value)])
+  Set(Array[Value])
+  Tagged(String, Value)
+}
+pub fn Value::equal(Self, Self) -> Bool
+pub fn Value::get(Self, Self) -> Self?
+pub fn Value::hash(Self) -> Int32
+pub fn Value::hash_combine(Self, Hasher) -> Unit
+pub fn Value::not_equal(Self, Self) -> Bool
+pub fn Value::to_repr(Self) -> @debug.Repr
+pub impl Eq for Value
+pub impl Hash for Value
+
+// Type aliases
+
+// Traits

@@ -1,0 +1,14 @@
+_build/
+.moon/
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Local workspace instructions and cross-project planning
+/AGENTS.md
+/AGENTS_zh.md
+/docs/PORTFOLIO.md
+/docs/PORTFOLIO_zh.md

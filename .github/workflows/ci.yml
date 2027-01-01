@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        target: [native, wasm-gc]
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install MoonBit
+        shell: bash
+        run: |
+          curl -fsSL https://cli.moonbitlang.com/install/unix.sh -o "$RUNNER_TEMP/install-moonbit.sh"
+          bash "$RUNNER_TEMP/install-moonbit.sh"
+          echo "$HOME/.moon/bin" >> "$GITHUB_PATH"
+      - run: moon version --all
+      - run: moon fmt --check
+      - uses: actions/setup-python@v7
+        if: matrix.target == 'native'
+        with:
+          python-version: '3.13'
+      - name: Verify generated files
+        if: matrix.target == 'native'
+        run: |
+          python scripts/generate_fixtures.py --check
+          python scripts/generate_unicode.py --check
+          moon info --target native,wasm-gc
+          git diff --exit-code -- '*.mbti'
+      - run: moon check --deny-warn --target ${{ matrix.target }}
+      - run: moon build --target ${{ matrix.target }}
+      - run: moon test --target ${{ matrix.target }}
+      - run: moon run cmd/examples --target ${{ matrix.target }}

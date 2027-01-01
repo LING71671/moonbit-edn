@@ -1,0 +1,310 @@
+{
+  "checked_on": "2026-11-01",
+  "timezone": "Asia/Shanghai",
+  "registry": {
+    "url": "https://mooncakes.io/api/v0/modules",
+    "snapshot_path": "work/mooncakes_modules_2026-11-01.json",
+    "count": 3518,
+    "sha256": "6D841579A0B6E8060EB0DFE5578E27C1C34C07F739004E830F6C637914D306D4",
+    "written": "2026-11-01T21:15:16.3125211+08:00",
+    "audio_exact_matches": [],
+    "edn_matches": [
+      {
+        "name": "Freon793/moonopt",
+        "description": "Optimization kernels for MoonBit: MPS/LP model interop, a sparse revised simplex with presolve and a dual simplex warm start, branch and bound for models with integer variables, and independently checkable optimality, infeasibility and unboundedness certificates.",
+        "repository": "https://github.com/Freon793/moonopt"
+      },
+      {
+        "name": "tiye/cirru-edn",
+        "description": "Extensible Data Notation in Cirru",
+        "repository": "https://github.com/Cirru/cirru-edn.mbt"
+      },
+      {
+        "name": "tiye/cirru-parser",
+        "description": "parser for Cirru Syntax",
+        "repository": "https://github.com/Cirru/parser.mbt"
+      }
+    ]
+  },
+  "repository_queries": [
+    {
+      "kind": "github-repositories",
+      "query": "edn moonbit",
+      "returned_count": 4,
+      "repositories": [
+        "Cirru/cirru-edn.mbt",
+        "peter-jerry-ye/cirru-edn.mbt",
+        "seanwallawalla/Cirru_Cirru-EDN.MBT",
+        "moonbit-pilot/cirru-edn.mbt"
+      ]
+    },
+    {
+      "kind": "github-repositories",
+      "query": "EDN language:MoonBit",
+      "returned_count": 4,
+      "repositories": [
+        "Cirru/cirru-edn.mbt",
+        "peter-jerry-ye/cirru-edn.mbt",
+        "moonbit-pilot/cirru-edn.mbt",
+        "seanwallawalla/Cirru_Cirru-EDN.MBT"
+      ]
+    },
+    {
+      "kind": "github-repositories",
+      "query": "Sonic moonbit",
+      "returned_count": 0,
+      "repositories": []
+    },
+    {
+      "kind": "github-repositories",
+      "query": "soundtouch moonbit",
+      "returned_count": 0,
+      "repositories": []
+    },
+    {
+      "kind": "github-repositories",
+      "query": "\"time stretch\" moonbit",
+      "returned_count": 0,
+      "repositories": []
+    },
+    {
+      "kind": "github-repositories",
+      "query": "\"phase vocoder\" moonbit",
+      "returned_count": 0,
+      "repositories": []
+    },
+    {
+      "kind": "github-repositories",
+      "query": "pitch language:MoonBit",
+      "returned_count": 1,
+      "repositories": [
+        "wrinh/ngan"
+      ]
+    }
+  ],
+  "code_queries": [
+    {
+      "kind": "github-code",
+      "query": "\"time-stretch\" language:MoonBit",
+      "total_count": 0,
+      "incomplete_results": false,
+      "results": []
+    },
+    {
+      "kind": "github-code",
+      "query": "\"WSOLA\" language:MoonBit",
+      "total_count": 0,
+      "incomplete_results": false,
+      "results": []
+    },
+    {
+      "kind": "github-code",
+      "query": "\"phase vocoder\" language:MoonBit",
+      "total_count": 0,
+      "incomplete_results": false,
+      "results": []
+    },
+    {
+      "kind": "github-code",
+      "query": "\"soundtouch\" language:MoonBit",
+      "total_count": 0,
+      "incomplete_results": false,
+      "results": []
+    },
+    {
+      "kind": "github-code",
+      "query": "\"parse_edn\" language:MoonBit",
+      "total_count": 0,
+      "incomplete_results": false,
+      "results": []
+    },
+    {
+      "kind": "github-code",
+      "query": "\"read_edn\" language:MoonBit",
+      "total_count": 0,
+      "incomplete_results": false,
+      "results": []
+    },
+    {
+      "kind": "github-code",
+      "query": "\"EDN reader\" language:MoonBit",
+      "total_count": 0,
+      "incomplete_results": false,
+      "results": []
+    },
+    {
+      "kind": "github-code",
+      "query": "\"sonicCreateStream\" extension:mbt",
+      "total_count": 0,
+      "incomplete_results": false,
+      "results": []
+    },
+    {
+      "kind": "github-code",
+      "query": "\"WSOLA\" extension:mbt",
+      "total_count": 0,
+      "incomplete_results": false,
+      "results": []
+    },
+    {
+      "kind": "github-code",
+      "query": "\"time_stretch\" extension:mbt",
+      "total_count": 0,
+      "incomplete_results": false,
+      "results": []
+    },
+    {
+      "kind": "github-code",
+      "query": "\"PSOLA\" language:MoonBit",
+      "total_count": 0,
+      "incomplete_results": false,
+      "results": []
+    },
+    {
+      "kind": "github-code",
+      "query": "\"preserve_pitch\" language:MoonBit",
+      "total_count": 0,
+      "incomplete_results": false,
+      "results": []
+    },
+    {
+      "kind": "github-code",
+      "query": "\"timeStretch\" language:MoonBit",
+      "total_count": 0,
+      "incomplete_results": false,
+      "results": []
+    },
+    {
+      "kind": "github-code",
+      "query": "\"timestretch\" language:MoonBit",
+      "total_count": 0,
+      "incomplete_results": false,
+      "results": []
+    }
+  ],
+  "source_commits": [
+    {
+      "repository": "waywardgeek/sonic",
+      "commit": "b93885dcb70aae50c6f76b0fe4e0868f029a077e",
+      "committed_at": "2026-03-14T16:02:34Z",
+      "url": "https://github.com/waywardgeek/sonic/commit/b93885dcb70aae50c6f76b0fe4e0868f029a077e"
+    },
+    {
+      "repository": "Sakuraqwq1/moonaudio",
+      "commit": "7cc8ad553f92b5bddc63a36ddb1a5194430e3f49",
+      "committed_at": "2026-10-21T08:51:36Z",
+      "url": "https://github.com/Sakuraqwq1/moonaudio/commit/7cc8ad553f92b5bddc63a36ddb1a5194430e3f49"
+    },
+    {
+      "repository": "moonbit-community/moon_rodio",
+      "commit": "6a20893e83a0a18ed32c76e426fab787f2583cf6",
+      "committed_at": "2026-10-30T14:01:08Z",
+      "url": "https://github.com/moonbit-community/moon_rodio/commit/6a20893e83a0a18ed32c76e426fab787f2583cf6"
+    },
+    {
+      "repository": "wrinh/ngan",
+      "commit": "75dedd10cac5f3243c6cbbf9712aec57f66c517e",
+      "committed_at": "2026-10-24T09:28:00Z",
+      "url": "https://github.com/wrinh/ngan/commit/75dedd10cac5f3243c6cbbf9712aec57f66c517e"
+    },
+    {
+      "repository": "Cirru/cirru-edn.mbt",
+      "commit": "dbbb6fa87450d2e06479f0bdf757a3a3e5adb965",
+      "committed_at": "2026-03-10T08:41:53Z",
+      "url": "https://github.com/Cirru/cirru-edn.mbt/commit/dbbb6fa87450d2e06479f0bdf757a3a3e5adb965"
+    },
+    {
+      "repository": "swaroopch/edn_format",
+      "commit": "4e33bcaf08539fde4990349ae3e9194c10bc8566",
+      "committed_at": "2026-08-24T12:24:52Z",
+      "url": "https://github.com/swaroopch/edn_format/commit/4e33bcaf08539fde4990349ae3e9194c10bc8566"
+    },
+    {
+      "repository": "edn-format/edn",
+      "commit": "a51127aecd318096667ae0dafa25353ecb07c9c3",
+      "committed_at": "2014-01-08T13:08:37Z",
+      "url": "https://github.com/edn-format/edn/commit/a51127aecd318096667ae0dafa25353ecb07c9c3"
+    },
+    {
+      "repository": "clojure/clojure",
+      "commit": "33fb064dee4cf8decdae71ed93f1a6262f7a4c28",
+      "committed_at": "2026-10-27T20:11:35Z",
+      "url": "https://github.com/clojure/clojure/commit/33fb064dee4cf8decdae71ed93f1a6262f7a4c28"
+    }
+  ],
+  "limits": [
+    "Absence in public search is not a proof of universal absence.",
+    "GitHub search covers indexed public/default-branch content and may omit private or unindexed work.",
+    "No project code has been implemented or tests executed in this research."
+  ],
+  "project": "moonbit-edn",
+  "conclusion": "No standard EDN reader/writer was located within the recorded scope. Cirru EDN is implemented but uses Cirru text syntax. Not a universal absence claim.",
+  "recommendation": "Initiate with complete standard data model; reserve 8-10 working days of 8 hours. Narrower consumer base than JSON. Do not deliver only a scalar subset.",
+  "source_findings": [
+    {
+      "repository": "Cirru/cirru-edn.mbt",
+      "paths": [
+        "README.md",
+        "src/lib.mbt"
+      ],
+      "finding": "Edn::parse invokes Cirru::parse; formatting constructs Cirru nodes and invokes Cirru::format. Standard EDN text grammar is distinct."
+    },
+    {
+      "repository": "swaroopch/edn_format",
+      "paths": [
+        "README.md",
+        "LICENSE.txt",
+        "tests.py"
+      ],
+      "finding": "Mature Python reader/writer; actual LICENSE.txt Apache-2.0 despite NOASSERTION GitHub detector. Tests include applicable standard cases plus extensions (ratios, radix, metadata, permissive keyword naming); curate using spec rather than copy unfiltered suite."
+    },
+    {
+      "repository": "clojure/clojure",
+      "paths": [
+        "test/clojure/test_clojure/edn.clj"
+      ],
+      "finding": "Inspected file defines generative read/write round-trip properties, not a complete standalone golden corpus; carries EPL-1.0 notices."
+    },
+    {
+      "repository": "edn-format/edn",
+      "paths": [
+        "README.md"
+      ],
+      "finding": "Authoritative format specification including N/M precise-number suffixes and collections/tags."
+    }
+  ],
+  "adoption": [
+    {
+      "url": "https://clojure.org/reference/deps_edn",
+      "finding": "deps.edn used by Clojure CLI and tools.deps for project dependency/classpath configuration."
+    },
+    {
+      "url": "https://docs.datomic.com/reference/edn.html",
+      "finding": "Datomic documents transaction, query and data EDN examples."
+    }
+  ],
+  "broad_code_query": {
+    "query": "\"edn\" extension:mbt",
+    "total_count": 1596,
+    "examined": "Top 30 results only, not exhaustive pagination",
+    "observed": "Cirru source plus unrelated Office/data/other substring matches"
+  },
+  "failed_query": {
+    "query": "\"EDN\" in:name language:MoonBit",
+    "http_status": 422,
+    "used_as_absence_evidence": false
+  },
+  "web_queries": [
+    "MoonBit \"EDN\" -site:github.com/Cirru -site:docs.moonbitlang.com",
+    "\"MoonBit\" \"edn\" \"parser\"",
+    "site:github.com \"MoonBit\" \"edn\" \"standard\"",
+    "site:mooncakes.io \"edn\""
+  ],
+  "execution_state": {
+    "implemented": false,
+    "tests_executed": false,
+    "oracle_executed": false,
+    "competition_registered": false,
+    "upstream_code_copied": false
+  }
+}

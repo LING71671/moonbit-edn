@@ -1,0 +1,92 @@
+{
+  "checked_at": "2026-11-01T21:33:22.922861+08:00",
+  "registry_url": "https://mooncakes.io/api/v0/modules",
+  "snapshot_date": "2026-11-01",
+  "record_count": 3518,
+  "snapshot_sha256": "6d841579a0b6e8060eb0dfe5578e27c1c34c07f739004e830f6c637914d306d4",
+  "queries": [
+    {
+      "regex": "\\bedn\\b",
+      "count": 1,
+      "modules": [
+        {
+          "name": "tiye/cirru-edn",
+          "version": "0.2.3",
+          "yanked": false,
+          "yanked_reason": null,
+          "license": "Apache-2.0",
+          "repository": "https://github.com/Cirru/cirru-edn.mbt",
+          "keywords": [
+            "cirru",
+            "edn"
+          ],
+          "description": "Extensible Data Notation in Cirru",
+          "is_new": false,
+          "created_at": "2026-02-18T13:20:22.643418"
+        }
+      ]
+    },
+    {
+      "regex": "cirru",
+      "count": 2,
+      "modules": [
+        {
+          "name": "tiye/cirru-edn",
+          "version": "0.2.3",
+          "yanked": false,
+          "yanked_reason": null,
+          "license": "Apache-2.0",
+          "repository": "https://github.com/Cirru/cirru-edn.mbt",
+          "keywords": [
+            "cirru",
+            "edn"
+          ],
+          "description": "Extensible Data Notation in Cirru",
+          "is_new": false,
+          "created_at": "2026-02-18T13:20:22.643418"
+        },
+        {
+          "name": "tiye/cirru-parser",
+          "version": "0.3.0",
+          "yanked": false,
+          "yanked_reason": null,
+          "license": "Apache-2.0",
+          "repository": "https://github.com/Cirru/parser.mbt",
+          "keywords": [
+            "Cirru"
+          ],
+          "description": "parser for Cirru Syntax",
+          "is_new": false,
+          "created_at": "2026-04-30T04:26:14.532956"
+        }
+      ]
+    },
+    {
+      "regex": "clojure",
+      "count": 0,
+      "modules": []
+    },
+    {
+      "regex": "extensible.?data.?notation",
+      "count": 1,
+      "modules": [
+        {
+          "name": "tiye/cirru-edn",
+          "version": "0.2.3",
+          "yanked": false,
+          "yanked_reason": null,
+          "license": "Apache-2.0",
+          "repository": "https://github.com/Cirru/cirru-edn.mbt",
+          "keywords": [
+            "cirru",
+            "edn"
+          ],
+          "description": "Extensible Data Notation in Cirru",
+          "is_new": false,
+          "created_at": "2026-02-18T13:20:22.643418"
+        }
+      ]
+    }
+  ],
+  "interpretation": "Metadata matches, including false positives; absence is not proof of no implementation."
+}

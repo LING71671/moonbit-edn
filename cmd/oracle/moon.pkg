@@ -1,0 +1,6 @@
+import {
+  "LING71671/edn",
+  "moonbitlang/core/env",
+}
+
+pkgtype(kind: "executable")
