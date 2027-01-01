@@ -2,6 +2,12 @@
 
 [English](VALIDATION.md) | [项目](../README_zh.md) | [验收清单](ACCEPTANCE_zh.md)
 
+## 2027-01-01 发布 0.1.0
+
+[GitHub Actions](https://github.com/LING71671/moonbit-edn/actions/runs/53131211099) 在独立的 Ubuntu 环境中构建了[提交 `5f53b85`](https://github.com/LING71671/moonbit-edn/commit/5f53b85fdc568911aa29b390ddd986b7b327aaac)。native 和 wasm-gc 均通过格式检查、无警告检查、构建、测试和示例运行，native 任务还校验了生成文件。
+
+统一换行符后，从 [Mooncakes](https://mooncakes.io/docs/LING71671/edn) 安装的 18 个文件均与该提交一致。在 Windows 上的独立模块中执行 `moon add LING71671/edn@0.1.0`，将 README 的导入声明放入 `moon.pkg`，测试放入 `example.mbt`。通过 `moon check --deny-warn` 后，分别用 native 和 wasm-gc 执行 `moon test`，两次往返测试均通过。
+
 ## 2027-01-01 MoonBit 1.0 RC3 复测
 
 工具版本为 `moon 0.1.20261218`、`moonrun 0.1.20261218`、`moonc v1.0.0-rc3+59b6157b9`。测试分别在 Windows 和 WSL 2 的 Debian 13 x86-64 独立源码目录中执行。本次迁移更新了特征派生语法、整数解析的进制参数和哈希集合插入方法，公开接口签名与 EDN 数据模型保持不变。

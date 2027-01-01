@@ -2,7 +2,7 @@
 
 [简体中文](ACCEPTANCE_zh.md) | [Project](../README.md)
 
-Checked items have local implementation/test evidence recorded in [validation](VALIDATION.md). Unchecked items remain unfinished; local results do not imply complete standard conformance, CI success, publication, or competition acceptance.
+See [validation](VALIDATION.md) for local tests, hosted CI and the published package. Unchecked items remain open. Full EDN conformance and competition acceptance have not been established.
 
 ## Types and precise values
 
@@ -28,6 +28,6 @@ Checked items have local implementation/test evidence recorded in [validation](V
 
 ## Delivery
 
-- [ ] Run `moon check`, `moon test`, format checks and native/wasm-gc tests in CI. Record clean setup and the exact commands needed for optional external differential tests.
-- [ ] Provide API/error docs, strict-standard boundary, equality/tag policies, limits, upstream attribution and known limitations; publish a participant-owned Mooncakes package.
+- [x] Run format checks, `moon check`, builds and tests on native and wasm-gc in [CI](https://github.com/LING71671/moonbit-edn/actions/runs/53131211099). Document the [optional external comparison](ORACLE.md).
+- [x] Document the API, errors, EDN boundaries, equality, tags, limits, attribution and known limitations. Publish [`LING71671/edn@0.1.0`](https://mooncakes.io/docs/LING71671/edn).
 - [ ] Record all fixture/oracle versions and show observed results in a report. Current initiation documents must not be replaced with invented results.

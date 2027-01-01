@@ -2,7 +2,7 @@
 
 [English](ACCEPTANCE.md) | [项目说明](../README_zh.md)
 
-勾选项已有本地实现与测试证据，见[验证记录](VALIDATION_zh.md)。未勾选项仍待完成；本地结果不代表全部标准一致性、CI 执行成功、发布或比赛验收通过。
+本地测试、托管 CI 和已发布包的实测结果见[验证记录](VALIDATION_zh.md)。未勾选项仍待完成。完整 EDN 标准一致性和比赛验收尚未确认。
 
 ## 类型与精度
 
@@ -28,6 +28,6 @@
 
 ## 交付
 
-- [ ] CI 执行 `moon check`、`moon test`、格式检查与 native/wasm-gc 测试，记录干净环境及可选外部差分测试命令。
-- [ ] 完成 API、错误、严格标准范围、相等/标签策略、资源限制、署名及已知限制文档，发布参赛者命名空间下的 Mooncakes 包。
+- [x] 在 [CI](https://github.com/LING71671/moonbit-edn/actions/runs/53131211099) 中对 native 和 wasm-gc 执行格式检查、`moon check`、构建和测试，记录[可选外部差分测试命令](ORACLE_zh.md)。
+- [x] 完成 API、错误、EDN 范围、相等性、标签、资源限制、署名及已知限制文档，发布 [`LING71671/edn@0.1.0`](https://mooncakes.io/docs/LING71671/edn)。
 - [ ] 固定语料及对照程序版本，在报告中写出实测结果，不能把当前立项说明替换成虚构通过记录。

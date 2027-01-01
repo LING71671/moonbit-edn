@@ -2,9 +2,15 @@
 
 [简体中文](VALIDATION_zh.md) | [Project](../README.md) | [Acceptance](ACCEPTANCE.md)
 
+## Release 0.1.0 on 2027-01-01
+
+[GitHub Actions](https://github.com/LING71671/moonbit-edn/actions/runs/53131211099) built [commit `5f53b85`](https://github.com/LING71671/moonbit-edn/commit/5f53b85fdc568911aa29b390ddd986b7b327aaac) in fresh Ubuntu jobs. Both native and wasm-gc passed formatting, warning-free checks, builds, tests and examples. The native job also checked generated files.
+
+All 18 files installed from [Mooncakes](https://mooncakes.io/docs/LING71671/edn) matched that commit after line-ending normalization. In an independent Windows module, we ran `moon add LING71671/edn@0.1.0`, put the README import in `moon.pkg` and its test in `example.mbt`, then ran `moon check --deny-warn` and `moon test` for native and wasm-gc. Both targets passed the round trip.
+
 ## MoonBit 1.0 RC3 on 2027-01-01
 
-The SDK included `moon` and `moonrun 0.1.20261218` and `moonc v1.0.0-rc3+59b6157b9`. Tests ran on Windows and in a separate source directory on Debian 13 x86-64 under WSL 2. The SDK migration changed the syntax for deriving traits, the radix argument for integer parsing and the hash set insertion method. Public signatures and the EDN data model are unchanged.
+The SDK included `moon 0.1.20261218`, `moonrun 0.1.20261218` and `moonc v1.0.0-rc3+59b6157b9`. Tests ran on Windows and in a separate source directory on Debian 13 x86-64 under WSL 2. The SDK migration changed the syntax for deriving traits, the radix argument for integer parsing and the hash set insertion method. Public signatures and the EDN data model are unchanged.
 
 | Check | Observed result |
 | --- | --- |
